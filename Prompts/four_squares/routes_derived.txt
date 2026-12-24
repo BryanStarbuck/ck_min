@@ -2713,11 +2713,6 @@
 /Photos/People/Scott_Wilson/Img_Photo_54fe58
 /Photos/People/Scott_Wilson/Img_Photo_cef969
 /Photos/People/Scott_Wilson/overview
-/Photos/People/Shawn_Sipes/Img_Photo_08f189
-/Photos/People/Shawn_Sipes/Img_Photo_9313f8
-/Photos/People/Shawn_Sipes/overview
-/Photos/People/Sipes_Family/Img_Family_Tree_e61935
-/Photos/People/Sipes_Family/overview
 /Photos/People/Skyler_Baird/Img_Photo_079b3e_x
 /Photos/People/Skyler_Baird/Img_Photo_3904c0_x
 /Photos/People/Skyler_Baird/Img_Photo_54ae6e_x

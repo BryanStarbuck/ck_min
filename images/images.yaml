@@ -46179,43 +46179,43 @@ level_3:
                   on_site_pages: ["site/docs/People/connor-dority.mdx", "site/docs/People/overview.mdx", "site/docs/Photos/People/Conor_Dority/Img_Photo_e1eab9.mdx", "site/docs/Photos/People/Conor_Dority/overview.mdx", "site/docs/Photos/People/overview.mdx", "site/docs/Medical/Hospital/hospital_scene_ems.mdx", "site/docs/People/brayden-glascock.mdx", "site/docs/People/cabot-phillips.mdx", "site/docs/People/charles-mcclintock-wilson.mdx", "site/docs/People/cj-pearson.mdx"]
                   ipfs_pinned: true
                   image_page: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Conor_Dority/Img_Photo_e1eab9.mdx"
-                  next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Shawn_Sipes/Img_Photo_9313f8.mdx"
+                  next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Ben_Shapiro/Img_Ben_Shapiro_e8a3a2.mdx"
                   on_pages: []
                   should_be_on_pages:
                     - page: "~/BGit/Bryan_git/charlie-kirk/site/docs/People/connor-dority.mdx"
                     - page: "~/BGit/Bryan_git/charlie-kirk/site/docs/People/overview.mdx"
         - level_4:
-            title: "Shawn Sipes"
-            _key: Shawn_Sipes
+            title: "Removed Person 1"
+            _key: Removed_Person_1
             number_of_images: 2
             number_of_images_recursive: 2
             images:
               - image:
                   cid: "QmVKkPX9HVVhzTDnkMEWez27W9jFBpNL1DMPLgZtVecuu7"
                   sha256: 9313f845ab312dbef3460bd603adc04a1e60e1221a9915c23f948a275208ce7b
-                  file_path: "~/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/ebfc0dc4-c538-4034-9bee-386a7d713405.jpeg"
-                  ai_description: "This is a digital screenshot of a Facebook post featuring a commemorative graphic dedicated to Shawn Sipes, a U.S. Army Inspector General Master Sergeant. The graphic includes a portrait photograph of Sergeant Sipes in his military uniform, set against a backdrop of a stylized American flag with bold white text overlays. The image is displayed within the black user interface of a mobile social media application, showing post details at the bottom."
-                  ai_description_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/ebfc0dc4-c538-4034-9bee-386a7d713405.jpeg.ai_description"
-                  ocr_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/ebfc0dc4-c538-4034-9bee-386a7d713405.jpeg.ocr"
+                  file_path: ""
+                  ai_description: "This is a digital screenshot of a Facebook post featuring a commemorative graphic dedicated to a U.S. Army Inspector General Master Sergeant. The graphic includes a portrait photograph of the sergeant in military uniform, set against a backdrop of a stylized American flag with bold white text overlays. The image is displayed within the black user interface of a mobile social media application, showing post details at the bottom."
+                  ai_description_file: ""
+                  ocr_file: ""
                   transcription_file: ""
-                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Photos/People/Shawn_Sipes/Img_Photo_9313f8.mdx", "site/docs/Photos/People/Shawn_Sipes/overview.mdx", "site/docs/Photos/People/overview.mdx"]
+                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Photos/People/overview.mdx"]
                   ipfs_pinned: true
-                  image_page: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Shawn_Sipes/Img_Photo_9313f8.mdx"
-                  next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Shawn_Sipes/Img_Photo_08f189.mdx"
+                  image_page: ""
+                  next_image: ""
                   on_pages: []
                   should_be_on_pages:
                     - page: "~/BGit/Bryan_git/charlie-kirk/site/docs/Influencers/podcasts-shawn-ryan.mdx"
               - image:
                   cid: "Qmdod111fBRJqa4ukEo4dHiY5FscBjij39GYisrvZR51A2"
                   sha256: 08f189e85643878fbad1b8d6a5611689f106463e843bae6b53d89ec2b8e70919
-                  file_path: "~/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/HJOAvwKW4AAnXhs.jpeg"
+                  file_path: ""
                   ai_description: "This image is a screenshot of a social media post, likely from Facebook, featuring a formal portrait of a male U.S. Army soldier. He is positioned in the center, wearing an Operational Camouflage Pattern (OCP) uniform, with a draped United States flag behind him. The post includes a text caption from a family member wishing him well on his fourth deployment, along with reaction counts and sharing metrics at the bottom."
-                  ai_description_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/HJOAvwKW4AAnXhs.jpeg.ai_description"
-                  ocr_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Shawn_Sipes/HJOAvwKW4AAnXhs.jpeg.ocr"
+                  ai_description_file: ""
+                  ocr_file: ""
                   transcription_file: ""
-                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Photos/People/Shawn_Sipes/Img_Photo_08f189.mdx", "site/docs/Photos/People/Shawn_Sipes/overview.mdx", "site/docs/Photos/People/overview.mdx"]
+                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Photos/People/overview.mdx"]
                   ipfs_pinned: true
-                  image_page: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Shawn_Sipes/Img_Photo_08f189.mdx"
+                  image_page: ""
                   next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Ben_Shapiro/Img_Ben_Shapiro_e8a3a2.mdx"
                   on_pages: []
                   should_be_on_pages:
@@ -46268,28 +46268,28 @@ level_3:
                   on_site_pages: ["site/docs/People/jeremy-gallman.mdx", "site/docs/People/overview.mdx", "site/docs/Photos/People/People_TBD/overview.mdx", "site/docs/Photos/People/overview.mdx"]
                   ipfs_pinned: true
                   image_page: ""
-                  next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Sipes_Family/Img_Family_Tree_e61935.mdx"
+                  next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Scott_Wilson/Img_Photo_54fe58.mdx"
                   on_pages: []
                   should_be_on_pages:
                     - page: "~/BGit/Bryan_git/charlie-kirk/site/docs/People/jeremy-gallman.mdx"
                     - page: "~/BGit/Bryan_git/charlie-kirk/site/docs/People/overview.mdx"
         - level_4:
-            title: "Sipes Family"
-            _key: Sipes_Family
+            title: "Removed Family 1"
+            _key: Removed_Family_1
             number_of_images: 1
             number_of_images_recursive: 1
             images:
               - image:
                   cid: "QmSMF6TG7A1GYxigGKQFvnXJKhTWT1bope2daKjX1cSTAd"
                   sha256: e619353e12d93cc4763d6e3b86888cc403c5c97bae5aa539afc5b1a46c2cef10
-                  file_path: "~/_Mirror/Politics/Charlie_Kirk_Mi/People/Sipes_Family/Family Tree.jpg"
+                  file_path: ""
                   ai_description: "A high-angle, top-down photograph of a blue plastic storage clipboard resting on a desk or table surface. Clipped to the board is a sheet of white paper containing a hand-drawn genealogical diagram and list of names, birth dates, and familial relationships written in black ink. The surrounding background shows hints of other papers and a yellow wooden pencil."
-                  ai_description_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Sipes_Family/Family Tree.jpg.ai_description"
-                  ocr_file: "~/BGit/Bryan_git/personal_large_files_bridge/_Mirror/Politics/Charlie_Kirk_Mi/People/Sipes_Family/Family Tree.jpg.ocr"
+                  ai_description_file: ""
+                  ocr_file: ""
                   transcription_file: ""
-                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Influencers/x/tnd.mdx", "site/docs/Mic/rob-oneill-navy-seal-testimony.mdx", "site/docs/Photos/People/Sipes_Family/Img_Family_Tree_e61935.mdx", "site/docs/Photos/People/Sipes_Family/overview.mdx", "site/docs/Photos/People/overview.mdx", "site/docs/TPUSA/LLCs/tw-lewis-aviation-llc.mdx", "site/docs/TPUSA/Nonprofits/tw-lewis-foundation.mdx", "site/docs/TPUSA/LLCs/gglf-2023-llc.mdx", "site/docs/TPUSA/LLCs/precision-granite-marble-llc.mdx", "site/docs/TPUSA/Nonprofits/turning-point-usa.mdx"]
+                  on_site_pages: ["site/docs/Influencers/podcasts-shawn-ryan.mdx", "site/docs/Influencers/x/tnd.mdx", "site/docs/Mic/rob-oneill-navy-seal-testimony.mdx", "site/docs/Photos/People/overview.mdx", "site/docs/TPUSA/LLCs/tw-lewis-aviation-llc.mdx", "site/docs/TPUSA/Nonprofits/tw-lewis-foundation.mdx", "site/docs/TPUSA/LLCs/gglf-2023-llc.mdx", "site/docs/TPUSA/LLCs/precision-granite-marble-llc.mdx", "site/docs/TPUSA/Nonprofits/turning-point-usa.mdx"]
                   ipfs_pinned: true
-                  image_page: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Sipes_Family/Img_Family_Tree_e61935.mdx"
+                  image_page: ""
                   next_image: "~/BGit/Bryan_git/charlie-kirk/site/docs/Photos/People/Scott_Wilson/Img_Photo_54fe58.mdx"
                   on_pages: []
                   should_be_on_pages:
